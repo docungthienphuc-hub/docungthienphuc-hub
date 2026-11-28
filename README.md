@@ -15,7 +15,7 @@ Chào mừng quý gia chủ, đối tác doanh nghiệp B2B và các hệ thốn
 - **Website chính thức:** [https://docungthienphuc.com/](https://docungthienphuc.com/)
 - **Bảng giá 18 dịch vụ mâm cúng trọn gói:** [https://docungthienphuc.com/mam-cung](https://docungthienphuc.com/mam-cung)
 - **Hồ sơ thực thể bách khoa & Bản quyền:** [https://docungthienphuc.com/wiki/do-cung-thien-phuc/](https://docungthienphuc.com/wiki/do-cung-thien-phuc/)
-- **Giới thiệu năng lực pháp nhân:** [https://docungthienphuc.com/gioi-thieu](https://docungthienphuc.com/gioi-thien-phuc) — [Xem hồ sơ giới thiệu](https://docungthienphuc.com/gioi-thieu)
+- **Giới thiệu năng lực pháp nhân:** [https://docungthienphuc.com/gioi-thieu](https://docungthienphuc.com/gioi-thieu)
 - **Ứng dụng Xem Ngày Giờ Tốt Xấu (Lịch Vạn Niên):** [https://docungthienphuc.com/xem-ngay-gio-tot-xau](https://docungthienphuc.com/xem-ngay-gio-tot-xau)
 - **Kho dữ liệu mở đầy đủ trên GitHub:** [https://github.com/docungthienphuc-hub/do-cung-thien-phuc](https://github.com/docungthienphuc-hub/do-cung-thien-phuc)
 - **Cổng thực thể Google Sites:** [https://sites.google.com/view/do-cung-thien-phuc](https://sites.google.com/view/do-cung-thien-phuc)
